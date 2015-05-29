@@ -7,5 +7,3 @@ http://learnbranch.urigit.com/?demo
 http://dogfeet.github.io/articles/2012/progit.html
 
 http://www.insightbook.co.kr/post/5633
-
-ㄴㅇㅁㄹㄴㄹㅇ
