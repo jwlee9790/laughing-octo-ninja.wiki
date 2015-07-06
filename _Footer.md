@@ -3,7 +3,7 @@
 #### 폴더 구조
 
 
-[asdf](#Naming)
+[asdf](#이름-짓기naming)
 
 #### 이름 짓기(Naming)s
 - **전역상수(Global constant)**
@@ -42,7 +42,7 @@
 
 
 
-#### Naming
+#### 이름 짓기(Naming)
 - **전역상수(Global constant)**
  - [ ] camelCase (globalConstant)
  - [ ] 모두 대문자 (*GLABALCONSTANT*)
