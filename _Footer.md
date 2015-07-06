@@ -18,7 +18,7 @@ This is the SlideShare Cocoa/Swift Style Guide we are using for our iOS 8 only a
 ---
 
 
-#### UITableView
+#### UITableViews
 - In a UITableViewCell subclass, create a read-only computed property for the reuse identifier for the cell. Use camel case with first letter uppercase, because it is a constant.
 
     *Note: Since Swift doesn't yet support stored class properties, that is why we use a read-only computed property for now.*
