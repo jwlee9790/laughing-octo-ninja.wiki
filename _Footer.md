@@ -6,7 +6,7 @@ This is the SlideShare Cocoa/Swift Style Guide we are using for our iOS 8 only a
 
 ### Table Of Contents
 
-* [UITableView](#uitableview-s-이름(마음))
+* [UITableView](#uitableview-s-이름마음)
 * [Strings](#strings)
 * [NSNotification](#nsnotification)
 * [App Delegate](#app-delegate)
